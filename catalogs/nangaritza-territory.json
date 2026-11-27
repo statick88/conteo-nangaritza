@@ -1,0 +1,214 @@
+{
+  "event": "seccionales-cpccs-2027",
+  "cutoff": "2026-10-14",
+  "sha256": "ad63a088ed00b445fa6bd4eea4c98581d34f1e079231a93e0309aed9676eac58",
+  "province": "19",
+  "cantons": [
+    {
+      "id": "130",
+      "name": "NANGARITZA",
+      "parishes": [
+        {
+          "id": "5520",
+          "name": "GUAYZIMI",
+          "precincts": [
+            {
+              "id": "905",
+              "name": "ESCUELA FISCOMISIONAL \"MONSEÑOR JORGE MOSQUERA\"",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 4
+                },
+                {
+                  "series": "F",
+                  "number": 5
+                },
+                {
+                  "series": "M",
+                  "number": 3
+                },
+                {
+                  "series": "M",
+                  "number": 4
+                },
+                {
+                  "series": "M",
+                  "number": 5
+                }
+              ]
+            },
+            {
+              "id": "906",
+              "name": "UNIDAD EDUCATIVA DEL MILENIO GUAYZIMI",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "F",
+                  "number": 2
+                },
+                {
+                  "series": "F",
+                  "number": 3
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4655",
+          "name": "NANKAIS",
+          "precincts": [
+            {
+              "id": "3529",
+              "name": "CENTRO EDUCATIVO BASICO INTERCULTURAL EDUCACION BILINGÜE JOSE LUIS NANTIPA",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4570",
+          "name": "NUEVO PARAISO",
+          "precincts": [
+            {
+              "id": "3526",
+              "name": "ESCUELA TENIENTE SEGUNDO QUIROZ",
+              "zone": {
+                "id": "1",
+                "name": "NUEVO PARAISO"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "id": "3527",
+              "name": "ESCUELA DE EDUCACIÓN BÁSICA MANUEL CAIZA UNTUÑA",
+              "zone": {
+                "id": "3",
+                "name": "SELVA ALEGRE"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "id": "3534",
+              "name": "CENTRO DE EDUCACION BASICA \"WAMPACH\"",
+              "zone": {
+                "id": "2",
+                "name": "YAWI"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1675",
+          "name": "ZURMI",
+          "precincts": [
+            {
+              "id": "3525",
+              "name": "UNIDAD EDUCATIVA COMUNITARIA INTERCULTURAL BILINGUE JUAN CHUINDA",
+              "zone": {
+                "id": "3",
+                "name": "SHAIMI"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "id": "3528",
+              "name": "UNIDAD EDUCATIVA PEDRO FERMIN CEVALLOS",
+              "zone": {
+                "id": "1",
+                "name": "ZURMI"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "F",
+                  "number": 2
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
